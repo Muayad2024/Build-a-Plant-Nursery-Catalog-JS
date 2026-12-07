@@ -1,0 +1,1 @@
+This code is an exercize on using Map and Sets in JS and it use the common methods that used in these two types 
